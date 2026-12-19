@@ -1,5 +1,7 @@
 # saywatch-mcp
 
+[日本語ガイドと検索サンプル](README.ja.md) · [Recording and privacy FAQ](https://saywatch.dadao.life/en/faq)
+
 [![faye916yang-ai/saywatch-mcp MCP server](https://glama.ai/mcp/servers/faye916yang-ai/saywatch-mcp/badges/score.svg)](https://glama.ai/mcp/servers/faye916yang-ai/saywatch-mcp)
 
 Let Claude Code, Cursor, Claude desktop and other MCP clients search and read what you recorded on your Apple Watch with the SayWatch app.
